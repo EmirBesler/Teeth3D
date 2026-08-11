@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\EmirB\\OneDrive\\Masa\u00FCst\u00FC\\Bitirme Projesi\\Di\u015F Projesine Dair Her \u015Fey\\Teeth3D\\ASP API\\Teeth3DASPBackend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{83330CBB-FFA7-4BB9-8ECD-20A3F6D7C6DA}|Teeth3DASPBackend\\Teeth3DASPBackend.csproj|c:\\users\\emirb\\onedrive\\masa\u00FCst\u00FC\\bitirme projesi\\di\u015F projesine dair her \u015Fey\\teeth3d\\asp api\\teeth3daspbackend\\teeth3daspbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83330CBB-FFA7-4BB9-8ECD-20A3F6D7C6DA}|Teeth3DASPBackend\\Teeth3DASPBackend.csproj|solutionrelative:teeth3daspbackend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83330CBB-FFA7-4BB9-8ECD-20A3F6D7C6DA}|Teeth3DASPBackend\\Teeth3DASPBackend.csproj|c:\\users\\emirb\\onedrive\\masa\u00FCst\u00FC\\bitirme projesi\\di\u015F projesine dair her \u015Fey\\teeth3d\\asp api\\teeth3daspbackend\\teeth3daspbackend\\models\\meshgenerationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83330CBB-FFA7-4BB9-8ECD-20A3F6D7C6DA}|Teeth3DASPBackend\\Teeth3DASPBackend.csproj|solutionrelative:teeth3daspbackend\\models\\meshgenerationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83330CBB-FFA7-4BB9-8ECD-20A3F6D7C6DA}|Teeth3DASPBackend\\Teeth3DASPBackend.csproj|c:\\users\\emirb\\onedrive\\masa\u00FCst\u00FC\\bitirme projesi\\di\u015F projesine dair her \u015Fey\\teeth3d\\asp api\\teeth3daspbackend\\teeth3daspbackend\\models\\segmentationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83330CBB-FFA7-4BB9-8ECD-20A3F6D7C6DA}|Teeth3DASPBackend\\Teeth3DASPBackend.csproj|solutionrelative:teeth3daspbackend\\models\\segmentationrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{83330CBB-FFA7-4BB9-8ECD-20A3F6D7C6DA}|Teeth3DASPBackend\\Teeth3DASPBackend.csproj|c:\\users\\emirb\\onedrive\\masa\u00FCst\u00FC\\bitirme projesi\\di\u015F projesine dair her \u015Fey\\teeth3d\\asp api\\teeth3daspbackend\\teeth3daspbackend\\controllers\\videocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{83330CBB-FFA7-4BB9-8ECD-20A3F6D7C6DA}|Teeth3DASPBackend\\Teeth3DASPBackend.csproj|solutionrelative:teeth3daspbackend\\controllers\\videocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\EmirB\\OneDrive\\Masa\u00FCst\u00FC\\Bitirme Projesi\\Di\u015F Projesine Dair Her \u015Fey\\Teeth3D\\ASP API\\Teeth3DASPBackend\\Teeth3DASPBackend\\Program.cs",
+              "RelativeDocumentMoniker": "Teeth3DASPBackend\\Program.cs",
+              "ToolTip": "C:\\Users\\EmirB\\OneDrive\\Masa\u00FCst\u00FC\\Bitirme Projesi\\Di\u015F Projesine Dair Her \u015Fey\\Teeth3D\\ASP API\\Teeth3DASPBackend\\Teeth3DASPBackend\\Program.cs",
+              "RelativeToolTip": "Teeth3DASPBackend\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:52:38.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MeshGenerationRequest.cs",
+              "DocumentMoniker": "C:\\Users\\EmirB\\OneDrive\\Masa\u00FCst\u00FC\\Bitirme Projesi\\Di\u015F Projesine Dair Her \u015Fey\\Teeth3D\\ASP API\\Teeth3DASPBackend\\Teeth3DASPBackend\\Models\\MeshGenerationRequest.cs",
+              "RelativeDocumentMoniker": "Teeth3DASPBackend\\Models\\MeshGenerationRequest.cs",
+              "ToolTip": "C:\\Users\\EmirB\\OneDrive\\Masa\u00FCst\u00FC\\Bitirme Projesi\\Di\u015F Projesine Dair Her \u015Fey\\Teeth3D\\ASP API\\Teeth3DASPBackend\\Teeth3DASPBackend\\Models\\MeshGenerationRequest.cs",
+              "RelativeToolTip": "Teeth3DASPBackend\\Models\\MeshGenerationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T18:28:43.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SegmentationRequest.cs",
+              "DocumentMoniker": "C:\\Users\\EmirB\\OneDrive\\Masa\u00FCst\u00FC\\Bitirme Projesi\\Di\u015F Projesine Dair Her \u015Fey\\Teeth3D\\ASP API\\Teeth3DASPBackend\\Teeth3DASPBackend\\Models\\SegmentationRequest.cs",
+              "RelativeDocumentMoniker": "Teeth3DASPBackend\\Models\\SegmentationRequest.cs",
+              "ToolTip": "C:\\Users\\EmirB\\OneDrive\\Masa\u00FCst\u00FC\\Bitirme Projesi\\Di\u015F Projesine Dair Her \u015Fey\\Teeth3D\\ASP API\\Teeth3DASPBackend\\Teeth3DASPBackend\\Models\\SegmentationRequest.cs",
+              "RelativeToolTip": "Teeth3DASPBackend\\Models\\SegmentationRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T17:54:25.079Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VideoController.cs",
+              "DocumentMoniker": "C:\\Users\\EmirB\\OneDrive\\Masa\u00FCst\u00FC\\Bitirme Projesi\\Di\u015F Projesine Dair Her \u015Fey\\Teeth3D\\ASP API\\Teeth3DASPBackend\\Teeth3DASPBackend\\Controllers\\VideoController.cs",
+              "RelativeDocumentMoniker": "Teeth3DASPBackend\\Controllers\\VideoController.cs",
+              "ToolTip": "C:\\Users\\EmirB\\OneDrive\\Masa\u00FCst\u00FC\\Bitirme Projesi\\Di\u015F Projesine Dair Her \u015Fey\\Teeth3D\\ASP API\\Teeth3DASPBackend\\Teeth3DASPBackend\\Controllers\\VideoController.cs",
+              "RelativeToolTip": "Teeth3DASPBackend\\Controllers\\VideoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-22T16:55:14.945Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

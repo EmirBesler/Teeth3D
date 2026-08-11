@@ -1,0 +1,6 @@
+@Teeth3DASPBackend_HostAddress = http://localhost:5267
+
+GET {{Teeth3DASPBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
